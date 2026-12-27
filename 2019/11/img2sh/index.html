@@ -139,8 +139,8 @@ here. You should check it out.
 servers. When we use the pip package manager in default, packages are downloaded
 from this server. In this project, I want that my package can be installed over
 PyPI. So I created a PyPI account and upload my package there.<br>to Uploading the PyPI package actually quite simple. The following commands are
-required to create a package from a module and to upload it to PyPI servers.</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-gdscript3 data-lang=gdscript3><span class=line><span class=cl><span class=n>python</span> <span class=n>setup</span><span class=o>.</span><span class=n>py</span> <span class=n>sdist</span> <span class=n>bdist_wheel</span>
-</span></span><span class=line><span class=cl><span class=n>twine</span> <span class=n>upload</span> <span class=o>--</span><span class=n>repository</span><span class=o>-</span><span class=n>url</span> <span class=n>https</span><span class=p>:</span><span class=o>//</span><span class=n>upload</span><span class=o>.</span><span class=n>pypi</span><span class=o>.</span><span class=n>org</span><span class=o>/</span><span class=n>legacy</span><span class=o>/</span> <span class=n>dist</span><span class=o>/*</span>
+required to create a package from a module and to upload it to PyPI servers.</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-fallback data-lang=fallback><span class=line><span class=cl>python setup.py sdist bdist_wheel
+</span></span><span class=line><span class=cl>twine upload --repository-url https://upload.pypi.org/legacy/ dist/*
 </span></span></code></pre></div><h3 id=optimizing-performance>Optimizing performance</h3><p>How can be the performance of the tool optimized? In the first prototype, the
 code is written with simple logic. This causes too much processing time because
 of the for loops inside it. The following code part is written to find the
