@@ -20,6 +20,8 @@ previous:
   other: "Previous"
 next:
   other: "Next"
+postNavigation:
+  other: "Post navigation"
 lastModified:
   other: "Last modified"
 categories:

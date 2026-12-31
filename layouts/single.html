@@ -49,18 +49,22 @@
   {{/* Previous/Next Navigation */}}
   {{- $prev := .PrevInSection -}}
   {{- $next := .NextInSection -}}
-  {{- if and $isPost (or $prev $next) -}}
-  <hr>
-  <p>
-    {{- with $prev -}}
-    <a href="{{ .Permalink }}">&larr; {{ .Title }}</a>
-    {{- end -}}
-    {{- if and $prev $next }} | {{ end -}}
-    {{- with $next -}}
-    <a href="{{ .Permalink }}">{{ .Title }} &rarr;</a>
-    {{- end -}}
-  </p>
-  {{- end -}}
+  {{- if and $isPost (or $prev $next) }}
+  <nav class="post-nav" aria-label="{{ i18n "postNavigation" | default "Post navigation" }}">
+    {{- with $prev }}
+    <a class="post-nav-link post-nav-prev" href="{{ .Permalink }}" rel="prev">
+      <small>&larr; {{ i18n "previous" | default "Previous" }}</small>
+      <span>{{ .Title }}</span>
+    </a>
+    {{- end }}
+    {{- with $next }}
+    <a class="post-nav-link post-nav-next" href="{{ .Permalink }}" rel="next">
+      <small>{{ i18n "next" | default "Next" }} &rarr;</small>
+      <span>{{ .Title }}</span>
+    </a>
+    {{- end }}
+  </nav>
+  {{- end }}
 
 </article>
 {{ end }}
