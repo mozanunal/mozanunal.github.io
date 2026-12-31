@@ -8,7 +8,7 @@
     {{- $papers = $papers | append . -}}
   {{- end -}}
 {{- end -}}
-{{- $topPapers := first 3 (sort $papers "year" "desc") -}}
+{{- $topPapers := first 3 (sort $papers "citations" "desc") -}}
 
 <div class="home">
   <section class="home-hero">
@@ -86,7 +86,7 @@
       {{- $venueShort := .venue_short | default (index (split .venue ",") 0) -}}
       <li>
         <a href="{{ .url }}">{{ .title }}</a>
-        <small>{{ $venueShort }} &middot; {{ .year }}{{ with .citations }} &middot; {{ . }} citations{{ end }}</small>
+        <small>{{ $venueShort }} &middot; {{ .year }}{{ with .citations }} &middot; {{ . }} {{ if eq . 1 }}citation{{ else }}citations{{ end }}{{ end }}</small>
       </li>
       {{- end }}
     </ul>
