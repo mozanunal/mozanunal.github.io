@@ -12,10 +12,17 @@ Bu yazımda her yerde temin edilebilecek ve maliyetsiz malzemelerle nasıl mini
 servo gimbal yapılacağını anlatacağım. Bu arada en baştan belirteyim kontrol
 kartı ve açı stabilizasyonu için daha sonra bir yazı hazırlayacağım.
 
+{{< columns >}}
 Proje içi kullandığım malzemeler 2 adet servo, Arduino Nano, mini kamera, yoğurt
 kabı, ve ataç. Gimbalin yapım aşamaları resimlerde sırasıyla anlatılmıştır.
 Özetlemek gerekirse;
 
+<--->
+
+![](IMG_20150605_163841.jpg)
+{{< /columns >}}
+
+{{< columns >}}
 1. Yoğurt kabından bir köşe 2 kenarıyla beraber çıkarılır.
 2. Servolardan bir tanesi için oyuk açılır ve servo oraya vidalanır.
 3. Bu servonun koluna ataç vidalanır.
@@ -28,15 +35,18 @@ kabı, ve ataç. Gimbalin yapım aşamaları resimlerde sırasıyla anlatılmı�
    problemi olacaktır diye tahmin ediyorum. Daha az esnek malzemeler
    kullanılarak bu sorun aşılabilir. 
 
-![](IMG_20150605_163841.jpg)
+<--->
 
 ![](IMG_20150605_184307.jpg)
+{{< /columns >}}
 
-![](IMG_20150605_192448.jpg)
-
-![](IMG_20150605_192500.jpg)
-
+{{< columns >}}
 Gimbalin servo deneme videosu. Kontrol kartı ve açı stabilizasyonuyla alakalı
 bir yazı en kısa zamanda yayınlayacağım. Tekrar görüşmek üzere.
+
+<--->
+
+![](IMG_20150605_192448.jpg)
+{{< /columns >}}
 
 {{< youtube id="xSuAIw2taVg" >}}

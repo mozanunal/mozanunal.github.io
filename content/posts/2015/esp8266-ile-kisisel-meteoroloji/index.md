@@ -43,6 +43,7 @@ voltaj  3.6 volt oluyor. Bu voltajda ESP sorunsuz çalıştı. _Zaman sorununda
 dolayı böyle pratik bir çözüm yaptım, benim tavsiyem uygun güç değerinde 3.3
 volt bir regülatör almanızdır._
 
+{{< columns >}}
 **DHT11-Arduino**
 
 VCC-> 5V GND-> GND OUT-> D4
@@ -55,37 +56,53 @@ VCC-> 5V GND-> GND A0-> A1
 
 VCC-> 5V GND-> GND A0-> A3
 
+<--->
+
+![](IMG_20150925_212355.jpg)
+{{< /columns >}}
+
+{{< columns >}}
 **ESP8266**
 
 VCC->5 volt ama 2 diyot üzerinden GND-> GND RX-> D11 TX-> D10 CH_PD->  3.3 V
 
 Logic Conventer üzerinden
 
-![](IMG_20150925_212341.jpg)
+<--->
 
 ![](IMG_20150925_212313.jpg)
+{{< /columns >}}
 
-![](IMG_20150925_212355.jpg)
-
+{{< columns >}}
 Bu ekran alıntıları evimde hali hazırda varolan wifi bağlı iken aldığım verilere
 aittir.
 
+<--->
+
 ![](Screenshot_2015-09-21-03-29-17.png)
+{{< /columns >}}
 
-![](Screenshot_2015-09-21-03-28-56.png)
-
+{{< columns >}}
 [Android programını buradan indirebilirsiniz.](https://drive.google.com/file/d/0B5j__Lyt9ozbR3dLVTI1aUluaDQ/view?usp=sharing)
 
+<--->
+
+![](Screenshot_2015-09-21-03-28-56.png)
+{{< /columns >}}
+
+{{< columns >}}
 ESP8266 wifi bulamadığı zaman kendi bağlantı noktası kurar ve o wifi üzerinden
 verileri alabiliriz. Bu ekran görüntüleri ise wifi olmadığı bir yerdeki
 kullanımına aittir.
 
-![](Screenshot_2015-09-21-03-32-30.png)
+<--->
 
-![](Screenshot_2015-09-21-03-32-20.png)
+![](Screenshot_2015-09-21-03-32-30.png)
+{{< /columns >}}
 
 **Kutunun Yapılışından Fotoğraflar**
 
+{{< columns >}}
 İstasyona uygun kolay yapılabilecek bir kutu yapmaya karar verdim. Kutu gerekli
 idi çünkü yağmur sensörü yağmura temas etmeli fakat diğer sensörler ve arduino
 suyla temas etmemeli. Bir diğer sıkıntı ise gaz sensörünün gaz ölçümü için
@@ -94,30 +111,27 @@ sorunları çözmek için gaz sensörü kabın altında bıraktım bu sayede hem
 sensörleri etkilemeyecek hem de yağmur yağarsa yağmurdan korunacak. Yağmur
 sensörü de kutunun üst tarafına monte ettim.
 
+<--->
+
+![](IMG_20150927_052253.jpg)
+{{< /columns >}}
+
+{{< columns >}}
 Açıkca söylemek gerekirse kutum çok da güzel bir kutu olmadı ama benim deneme
 sürecim boyunca işimi görmeme yetti. Kutu konusunu geliştirmem gerektiğimin
 farkındayım ama :)
 
-Tekrar görüşmek üzere...
+<--->
 
 ![](IMG_20150927_051714.jpg)
+{{< /columns >}}
 
-![](IMG_20150927_051020.jpg)
+Tekrar görüşmek üzere...
 
-![](IMG_20150927_051025.jpg)
-
-![](IMG_20150927_052253.jpg)
-
-![](IMG_20150927_052257.jpg)
-
+{{< columns >}}
 **Kullanımdan Fotoğraflar**
 
-![](IMG_20150927_052636.jpg)
-
-![](IMG_20150927_052610.jpg)
-
-![](IMG_20150927_092540.jpg)
+<--->
 
 ![](IMG_20150927_052528.jpg)
-
-![](IMG_20150927_092548.jpg)
+{{< /columns >}}

@@ -36,38 +36,74 @@ Kısacası, Android programlama asıl odaklandığınız nokta değilse fakat
 projelerinizde Android kullanmak istiyorsanız Droid Script tam aradığınız
 program. Fazla zaman ayırmadan istediğiniz uygulamayı geliştirmeniz mümkün.
 
+{{< columns >}}
 Örnekler
 
-![](Screenshot_2015-08-17-09-10-10.png)
+<--->
 
+![](Screenshot_2015-08-17-09-10-10.png)
+{{< /columns >}}
+
+{{< columns >}}
 Dokümentasyonu
 
-![](Screenshot_2015-08-17-09-10-01.png)
+<--->
 
+![](Screenshot_2015-08-17-09-10-01.png)
+{{< /columns >}}
+
+{{< columns >}}
 Kamera örnek uygulama
 
-![](Screenshot_2015-08-17-09-12-18.png)
+<--->
 
+![](Screenshot_2015-08-17-09-12-18.png)
+{{< /columns >}}
+
+{{< columns >}}
 Android içindeki geliştirme ortamı
 
-![](Screenshot_2015-08-17-09-12-10.png)
+<--->
 
+![](Screenshot_2015-08-17-09-12-10.png)
+{{< /columns >}}
+
+{{< columns >}}
 WebGL ile yapılmış Flappy Bird tarzı oyun
 
-![](Screenshot_2015-08-17-09-11-46.png)
+<--->
 
+![](Screenshot_2015-08-17-09-11-46.png)
+{{< /columns >}}
+
+{{< columns >}}
 Network uygulama örnekleri
 
-![](Screenshot_2015-08-17-09-11-04.png)
+<--->
 
+![](Screenshot_2015-08-17-09-11-04.png)
+{{< /columns >}}
+
+{{< columns >}}
 CanvGauge Kütüphanesi Kullanımı
 
-![](Screenshot_2015-08-17-09-10-55.png)
+<--->
 
+![](Screenshot_2015-08-17-09-10-55.png)
+{{< /columns >}}
+
+{{< columns >}}
 Dokümantasyonun içinden
 
-![](Screenshot_2015-08-17-09-10-28.png)
+<--->
 
+![](Screenshot_2015-08-17-09-10-28.png)
+{{< /columns >}}
+
+{{< columns >}}
 Browser tabanlı geliştirme ortamı
 
+<--->
+
 ![](Capture.jpg)
+{{< /columns >}}

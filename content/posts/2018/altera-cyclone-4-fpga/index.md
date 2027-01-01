@@ -40,46 +40,79 @@ olarak görmüyorum.
 
 ### Bağlantılar
 
+{{< columns >}}
 Fpga kartını aşağıdaki gibi bağlamalıyız. Bunun için bilgisayarımızda 2 adet usb
 portu olması gerekir. İlk port güç için kullanılıyor. İkinci port da jtag olarak
 kullanılıyor; buradan kod yükleme, debug gibi operasyonları
 gerçekleştirebiliriz.
 
-![Altera Cyclone IV](1517774609687.png)
+<--->
 
+![Altera Cyclone IV](1517774609687.png)
+{{< /columns >}}
+
+{{< columns >}}
 Aşağıda ise geliştirme kartının pin bağlantılarını bulabilirsiniz. Bunu
 aliexpressden kopyaladım. Çok güvenilir bi kaynak değil ama pinleri kontrol
 ettim problem yok.
 
+<--->
+
 ![pinout](1517769802607.png)
+{{< /columns >}}
 
 ### Proje oluşturma
 
+{{< columns >}}
 Bu bölümde Quartus Prime kullanarak nasıl proje oluşturacağımızı anlatacağım.
 Aşağıdaki ekran açılış ekranı. Burdan yeni proje oluşturmayı seçiyoruz.
 
-![Quartus Lite 17](1517768578946.png)
+<--->
 
+![Quartus Lite 17](1517768578946.png)
+{{< /columns >}}
+
+{{< columns >}}
 Projemizi oluşrutulacağı dosya dizini ve ismini seçiyoruz.
 
-![New Project Wizard](1517768612762.png)
+<--->
 
+![New Project Wizard](1517768612762.png)
+{{< /columns >}}
+
+{{< columns >}}
 Proje tipi olarak boş proje seçiyoruz.
 
-![Project Type](1517768673693.png)
+<--->
 
+![Project Type](1517768673693.png)
+{{< /columns >}}
+
+{{< columns >}}
 Burada Fpga kartımızın üzerindeki chipseti seçmemiz gerekir. Bu karttaki
 çipsetin tam ismi Cyclone IV EPCE6E22C8. Çipin üzerinden direk okuyabilirsiniz.
 
+<--->
+
 ![Fpga Selection](1517768688154.png)
+{{< /columns >}}
 
+{{< columns >}}
 Malesef Eda toolarıyla veya simülasyonla alakalı bir tecrübem olmadı henüz o
-yüzden boş bıraktım buraları.\
-![Eda Tools](1517768694911.png)
+yüzden boş bıraktım buraları.
 
+<--->
+
+![Eda Tools](1517768694911.png)
+{{< /columns >}}
+
+{{< columns >}}
 Bu proje oluşturma için son adımdı. Seçimlerimizle alakalı bir özet sayfası.
 
+<--->
+
 ![Summary](1517768702985.png)
+{{< /columns >}}
 
 ### Hello World
 
@@ -87,16 +120,25 @@ Bildiğiniz gibi programlama dillerinde veya elektronik kartlarda ilk
 çalıştırılan koda-uygulamaya "Hello World" uygulaması denir. Biz de hello world
 uygulaması olarak and gate yapacağız.
 
+{{< columns >}}
 Sol tarafta projedeki dosyaların ve modullerin hiyararşik dizilimini
 inceleyebilirsiniz. Proje geliştirme esnasında burası ile çok fazla haşır neşir
 olacaksınız.
 
-![Hierachy](1517768710777.png)
+<--->
 
+![Hierachy](1517768710777.png)
+{{< /columns >}}
+
+{{< columns >}}
 Devamında projeye bir verilog dosyası ekleyebiliriz.
 
-![New File](1517768748975.png)
+<--->
 
+![New File](1517768748975.png)
+{{< /columns >}}
+
+{{< columns >}}
 Oluşturulan dosya "top module" olarak seçilmelidir. Aşağıdaki verilog kodları
 yazıldıktan sonra üçgen mavi ok ile proje compile edilir. Peki compile aşamaları
 nelerdir derseniz:
@@ -108,24 +150,46 @@ nelerdir derseniz:
 - Son olarak binary dosya oluşturulur. Sol alt kısımda görüldüğü gibi bütün
   işlemler yeşil olmalıdır. Yoksa kodunuzda bir problem var demektir.
 
-![Compile Project](1517770190974.png)
+<--->
 
+![Compile Project](1517770190974.png)
+{{< /columns >}}
+
+{{< columns >}}
 - Bu arada kodu derlemen önce "Pin Planner" aracı kullanarak "top_module"deki giriş çıkışları gerçek pinlere
   bağlamak gerekir. Ben burada 2 butonu and kapısının girişlerine, ledi ise and
   kapısının çıkışına bağladım.
 
-![Pin Planner](1517770137749.png)
+<--->
 
+![Pin Planner](1517770137749.png)
+{{< /columns >}}
+
+{{< columns >}}
 - Projenin derleme raporunun bir kısmı aşağıdaki gibidir.
 
-![Compile Report](1517770103777.png)
+<--->
 
-- Sonra "programmer" açılır. Usb blaster göremezse sürücülerinin güncellemesi gerekir. Eğer sürücü problemi yoksa Usb Blasterı otomatik gözükecektir.
+![Compile Report](1517770103777.png)
+{{< /columns >}}
+
+{{< columns >}}
+- Sonra "programmer" açılır.
+
+<--->
 
 ![Programmer](1517770315712.png)
+{{< /columns >}}
+
+{{< columns >}}
+Usb blaster göremezse sürücülerinin güncellemesi gerekir. Eğer sürücü problemi yoksa Usb Blasterı otomatik gözükecektir.
+
+<--->
 
 ![Hardware Setup](1517770348265.png)
+{{< /columns >}}
 
+{{< columns >}}
 - Son olarak start tuşuna
   bastığımızda kodu fpgaye yükleyecektir. Daha sonrasınd "key1" ve "key2"
   butonlarını kullanarak kodu test edebilirsiniz. Bu yazı için anlatacaklarım bu
@@ -133,6 +197,9 @@ nelerdir derseniz:
   uygun fiyatlı bir paket ile. Umarım bu tarz cihazların kullanımı hobi
   elektroniğinde ve elektronik eğitiminde hızla artar. Tekrar görüşmek üzere...
 
+<--->
+
 ![image](1517774536266.png)
+{{< /columns >}}
 
 https://www.altera.com/en_US/pdfs/literature/ug/ug_civgx_fpga_dev_kit.pdf

@@ -107,36 +107,63 @@ Our soution covers most of challange as below.
 
 ### What is The Solution?
 
+{{< columns >}}
 APP + IoT Band + Cloud!
 
-![](image-4.jpg)
+<--->
 
+![](image-4.jpg)
+{{< /columns >}}
+
+{{< columns >}}
 IoT Band
 
+<--->
+
 ![](image-1.jpg)
+{{< /columns >}}
 
+{{< columns >}}
 Gateway between IoT Band and Cloud Server
-![](image-2.jpg)
 
-Cloud Server ![](image-5.jpg)
+<--->
+
+![](image-2.jpg)
+{{< /columns >}}
+
+{{< columns >}}
+Cloud Server
+
+<--->
+
+![](image-5.jpg)
+{{< /columns >}}
 
 ---
 
 ### How its Working?
 
-![](image-6.jpg)
-
+{{< columns >}}
 For better describition, you can watch project video.
+
+<--->
+
+![](image-6.jpg)
+{{< /columns >}}
 
 ---
 
 ### Thank you for your time
 
+{{< columns >}}
 We are to happy to participate this contents. We hope we will join next year
 again. By the way, you can see technologies which we used while hackathon
 process.
 
+<--->
+
 ![](image-3.jpg)
+{{< /columns >}}
 
 I want to finish with a quote from Richard Bronson.
 

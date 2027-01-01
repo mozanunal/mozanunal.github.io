@@ -247,6 +247,10 @@ article, section {
     margin-bottom: var(--space-8);
 }
 
+article {
+    overflow-wrap: break-word;
+}
+
 /* List pages render each item as a flat row separated by a divider. */
 #main-content > section > article {
     margin: 0;

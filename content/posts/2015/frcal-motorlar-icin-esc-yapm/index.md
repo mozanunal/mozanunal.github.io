@@ -27,35 +27,51 @@ anahtarlayabiliyor. Ayıca üzerinden 28 amper sıkıntısız geçebiliyor. Bu
 özellikleriyle projemiz için oldukça
 uygun. [Datasheetine buradan ulaşabilirsiniz.](https://www.irf.com/product-info/datasheets/data/irl540n.pdf)
 
+{{< columns >}}
 Uygun mosfeti seçmek için LTSpice programı üzerinden simülasyon yapmam gerekti
 aşağıdan simülasyon devresi ve elde ettiğim grafikleri inceleyebilirsiniz.
 
-![](esc2.jpg)
+<--->
 
+![](esc2.jpg)
+{{< /columns >}}
+
+{{< columns >}}
 Şekildeki devrede V2 voltajı, arduinodan mosfeti sürmek için uygulanacak olan
 voltajı temsil etmektedir. O voltaj aralığında düzgün çalışıp çalışmayacağını
 anlamak için 0-5 volt aralığındaki bütün voltajlar uygulanarak yükümüz yani R2
 üzerinden geçen akım takip edilmiştir. 2.2 volt ile rahatlıkla anahtarlama
 yapılmaktadır.
 
-![](esc1.jpg)
-
 Şekildeki gördüğümüz gibi PWM göndereceğimiz yerden 0 volt uygulandığında
 motorun üzerinden geçen akım sıfıra yakın iken, 5 volt gönderildiğinde motorumuz
 çalışıyor.
 
+<--->
+
+![](esc1.jpg)
+{{< /columns >}}
+
+{{< columns >}}
 Motorun arduino pini üzerinden kontrolü bu şekilde, fakat PWM kavramına yabancı
 iseniz hız kontrolünü nasıl yaptığımı anlamamış olabilirsiniz. PWM (Pulse Width
 Modulation) ,yani Sinyal Genişlik Modülasyonu, belli bir frekansta ve faklı
 genişliklerde bir dijital işarettir. Aşağıdaki şekilden inceleyebileceğiniz gibi
 farklı genişliklerde PWM sinyalleri uygulanarak motorun hız kontrolü sağlanır.
 
-![](PWM_duty_cycle.jpg)
+<--->
 
+![](PWM_duty_cycle.jpg)
+{{< /columns >}}
+
+{{< columns >}}
 Diyot mosfeti motorda indüklenecek ters akımdan dolayısıyla gerilimden kurtarmak
 için oraya konulmuştur. Ve son olarak yaptığım devrenin gerçek hayata geçirilmiş
 halini ve denenmesini aşağıda bulabilirsiniz. Tekrar görüşmek üzere...
 
-{{< youtube id="BcUQpyjQ4WA" >}}
+<--->
 
 ![](IMG_20150819_160944.jpg)
+{{< /columns >}}
+
+{{< youtube id="BcUQpyjQ4WA" >}}
