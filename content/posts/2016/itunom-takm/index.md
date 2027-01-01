@@ -15,7 +15,6 @@ bünyesinde İTÜNOM Otonom Hava Araçları Takımını kurduk. 2 Senedir aktif 
 olan Student Unmanned Air System yarışmasına 2015 yılında katıldık 2016 yılında
 da katılmak için hazırlanıyoruz.
 
-{{< columns >}}
 Takımımızda şu an 10 kişiyiz. 3 adet uçak, 2 adet uzay, 2 adet elektronik, 2
 adet bilgisayar, 1 adet kontrol mühendisliğinden üyemiz var. Özellikle
 multidisipliner bir takım olmayı tercih ettik. Bu sayede her üyemizin farklı bir
@@ -25,12 +24,8 @@ Takımımızın Sitesi: [https://www.itunom.com/](https://www.itunom.com/)\
 Facebook
 Sayfası: [https://www.facebook.com/itunom](https://www.facebook.com/itunom)
 
-<--->
-
 ![](10856564_867353213321847_2384873583172940302_o.jpg)
-{{< /columns >}}
 
-{{< columns >}}
 Biraz çalışmalarımızdan bahsetmek istiyorum. Çalışmalarımız genel itibariyle
 multikopterler üzerine. Toplanması, mekanik ve elektriksel analizleri (İtki
 analizi ve uçuş sırasında anlık akım analizi). Yarışmadaki görevlerin
@@ -41,12 +36,8 @@ belli bir yere geldik ama bitmedi tamamen
 henüz. [https://github.com/mozanunal/SimplePilot](https://github.com/mozanunal/SimplePilot) buradan
 takip edebilirsiniz. Açık kaynaklı bir proje.
 
-<--->
-
 ![](11027471_901536879903480_1889996898386174550_n.jpg)
-{{< /columns >}}
 
-{{< columns >}}
 Yani uzun lafın kısası, boş zamanlarımızı verimli bir şekilde değerlendirmek
 isteyen bir grup İTÜ öğrencisiyiz. Biraz daha öznel olarak anlatmam gerekirse
 ben takımımızı bir aile gibi görüyorum. Genelde çalışmalarımızı derslerimizden
@@ -61,12 +52,6 @@ arkadaşlarıma buradan tekrar teşekkür etmek istiyorum. İnanıyorum ki hep b
 daha bir sürü başarılara imza atacağız ama bu güzel arkadaşlıklarla ben
 emeklerimin karşılığını çoktan almış gibi hissediyorum.
 
-<--->
-
-![](10989258_879668248757010_1403157962482540600_o.jpg)
-{{< /columns >}}
-
-{{< columns >}}
 Bahsetmek istediğim bir diğer konu da şu: Takımımız çalışmalarını devam
 ettirebilmek için diğer öğrenci kulüpleri gibi sizlerin katkılarına ihtiyacı
 var. Bize yapabileceğiniz en küçük katkı bizi çok mutlu edecektir. Destek
@@ -76,8 +61,6 @@ Hesap bilgileri için:
 [https://blog.itunom.com/iletisim/](https://blog.itunom.com/iletisim/)
 
 **Ayrıntılı bilgi ve sorularınız için: mehmetozanunal@gmail.com**
-
-<--->
+![](10989258_879668248757010_1403157962482540600_o.jpg)
 
 ![](image-1.png)
-{{< /columns >}}

@@ -14,7 +14,6 @@ Bugünkü yazımda ESP8266 modüllerinden bahsetmek istiyorum. Bu modül seri po
 fiyatından çok daha fazlasını hakkettiğini göreceksiniz. Özelliklerine geçecek
 olursak;
 
-{{< columns >}}
 - 802.11 b/g/n desteği
 
 - Wi-Fi Direct (P2P) Desteği
@@ -35,12 +34,8 @@ olursak;
 
 - Stand-by durumunda güç tüketimi < 1mW
 
-<--->
-
 ![](pr_01_2666_max.jpg)
-{{< /columns >}}
 
-{{< columns >}}
 Modülümüz yaygın tüm wifi protokollerini destekliyor, yerel ağdan ve internet
 üzerinden yapabileceğimiz binlerce çeşit uygulama için oldukça elverişli.
 Üzerinde 32 bitlik işlemci mevcut. 19.5 dBm çıkış gücüne sahip, full güç ile
@@ -50,10 +45,7 @@ sinyal alınabildiği test edilmiş bu fiyat ve bu boyutta bir modül için raka
 videosunu izleyebilirsiniz. Boyut konusuna gelecek olursak boyutları 2.1 cmX 1.3
 cm, üzerinde dahili PCB anten bulunuyor.
 
-<--->
-
 ![](IMG_20150311_214258.jpg)
-{{< /columns >}}
 
 **Internet of Things**
 
@@ -69,17 +61,12 @@ bilgisayar telefon gibi herhangi bir ağa bağlanabilen aletlerle kontrol edebil
 efektif hale getirebilir.Aynı zamanda hali hazırda var olan wifi ağlarını
 kullanmaları modullerin entegre edilebilirliğini artırıyor.
 
-{{< columns >}}
 Bu yazıda Esp8266 modülünün kullanımına sadece bir giriş yapacağız, modülümüzle
 HTML sayfası oluşturup, bilgisayarımızdan bağlanacağız. Modülümüzün kullanımına
 gelecek olursak pin dizilimi aşağıdaki gibidir.
 
-<--->
-
 ![](ESP8266-Pinout-300x124.png)
-{{< /columns >}}
 
-{{< columns >}}
 Bizim yapacağımız bağlantılar ise şu şekilde olmalıdır.
 
 VCC---> Arduino 3.3 V
@@ -92,10 +79,7 @@ TX----->Serial 1 RX
 
 CH_PD> Arduino 3.3 V
 
-<--->
-
 ![](IMG_20150311_214231.jpg)
-{{< /columns >}}
 
 > Önemli Uyarı: Bu modül 3.3 volt ile çalışmaktadır ve
 rx tx pini de 5 volta dayanıklı değildir. Ben bu projede Arduino DUE kullandığım
@@ -185,45 +169,23 @@ String sendData(String command, const int timeout, boolean debug)
 }
 ```
 
-{{< columns >}}
 Esp8266yı Acces Point olarak kullanıyoruz. Yani bizim için wifi ağı kurar kodu
 yükledikten sonra ağa bağlanın.
 
-<--->
-
 ![](adsiz.png)
-{{< /columns >}}
 
-{{< columns >}}
-Serial porttan gelen veriler bu şekilde olmalıdır.
-
-<--->
-
-![](ekran-alintisi.png)
-{{< /columns >}}
-
-{{< columns >}}
-Problem yaşadığımızda buradan
+Serial porttan gelen veriler bu şekilde olmalıdır. Problem yaşadığımızda buradan
 kontrol edip DEBUG yapabiliriz.
 
-<--->
+![](ekran-alintisi.png)
 
 ![](dsaxsxa.png)
-{{< /columns >}}
 
-{{< columns >}}
 Programımızın çıktısı bu şekilde olacaktır.
 
-<--->
-
 ![](ekran-alintisisdsd.png)
-{{< /columns >}}
 
-{{< columns >}}
 String halinde Arduino'ya yüklediğimiz HTML dosyasını modül wifi ağında
 paylaşır.
 
-<--->
-
 ![](fhrfg.png)
-{{< /columns >}}

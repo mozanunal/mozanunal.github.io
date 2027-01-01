@@ -22,40 +22,22 @@ de kısa devre koruması da var. Bu da güvenlik açısından da uygun hale geti
 
 Yapımına geçersek;
 
-{{< columns >}}
 Bir power bankin icin açıyoruz ve pilin uçlarına mt3608in input pinlerini
-lehimliyoruz.
-
-<--->
-
-![](IMG_20160309_125551.jpg)
-{{< /columns >}}
-
-{{< columns >}}
-Kabloları çıkarmak için bir delik açabiliriz.
-
-<--->
-
-![](IMG_20160309_131250.jpg)
-{{< /columns >}}
-
-{{< columns >}}
-Mt3608 modulü
+lehimliyoruz. Kabloları çıkarmak için bir delik açabiliriz. Mt3608 modulü
 kutunun dışında kalıyor onun çıkışına da 2 adet jumper lehimliyoruz. Bu sayede
-kolayca breadboard üzerinde falan kullanabiliriz.
-
-<--->
-
-![](IMG_20160309_131936.jpg)
-{{< /columns >}}
-
-{{< columns >}}
-Modülün üzerindeki
+kolayca breadboard üzerinde falan kullanabiliriz. Modülün üzerindeki
 potansiyometreden çıkış voltajını ayarlıyoruz. Ve sonuç olarak kolayca cebimizde
 taşıyabileceğimiz bir güç kaynağımız olmuş oldu. Hem de telefonumuzu şarj etmeye
 de devam edebiliriz.
 
-<--->
+![](IMG_20160309_125524.jpg)
+
+![](IMG_20160309_125551.jpg)
+
+![](IMG_20160309_125741.jpg)
+
+![](IMG_20160309_131250.jpg)
+
+![](IMG_20160309_131936.jpg)
 
 ![](IMG_20160309_132051.jpg)
-{{< /columns >}}

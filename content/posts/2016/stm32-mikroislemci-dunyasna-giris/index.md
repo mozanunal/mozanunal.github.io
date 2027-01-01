@@ -7,7 +7,6 @@ author: Mehmet Ozan Ünal
 date: 2016-11-08 15:53:00
 ---
 
-{{< columns >}}
 **Herkese Merhabalar,**\
 Bu yazımda yeni bir alana hızlıca bir giriş yapıyorum. Zaman zaman
 projelerimizde 8 bitlik atmel veya pic işlemcilerin beklentiyi karşılamadığı
@@ -21,12 +20,8 @@ projelerin pek çoğu için yeterli özelliklere sahip olan en uygun fiyatlı
 işlemci. Geliştirme kartı olmadan sadece işlemci 1 - 2 dolar gibi çok iyi bir
 fiyata sahip. Özelliklerine aşağıdan ulaşabilirsiniz.
 
-<--->
-
 ![](M3-f2.png)
-{{< /columns >}}
 
-{{< columns >}}
 Evet özellikler güzel peki nereden nasıl başlarım diyorsanız size bir kaç önerim
 var.\
 Bu girişi yapmak için gerekli malzemeler:
@@ -34,10 +29,7 @@ Bu girişi yapmak için gerekli malzemeler:
 - STM32F103C8T6 geliştirme kartı
 - Stlink (Ya da FTDI üzerinden de kod yükleyebilirsiniz ama debug yapılmıyor)
 
-<--->
-
 ![](IMG_20160908_143527-426588.jpg)
-{{< /columns >}}
 
 Gerekli programlar:
 
@@ -79,94 +71,58 @@ projeyi farklı IDE seçenekleri için oluşturabiliriz. Oluşturulan projede HA
 driver veya CMSIS kütüphanesi ayarlarıyla uğraşmamıza gerek kalmaz CubeMX
 hepsini projeye ekler.
 
-{{< columns >}}
-STM32F103C8T6 işlemcisi seçilir.
-
-<--->
-
+STM32F103C8T6 işlemcisi seçilir.\
 ![](Capture.png)
-{{< /columns >}}
 
-{{< columns >}}
 Bizi karşalayan ekran böyle olacaktır. Buradan kullanmak istediğiniz "Çevresel
 Birimleri" seçip ayarlarını yapabiliriz. Örneğin Uart birimini aktifleştirip
 baud rate'ini 9600 olarak seçebiliriz. Hatta Uart RX için çalışan bir DMA
 interrupt'ı oluşturabiliriz. Üstelik sadece bir kaç tık ile.
 
-<--->
-
 ![](Capture2.png)
-{{< /columns >}}
 
-{{< columns >}}
 Geliştirme boardu datasheetinden alınan devre şeması. CubeMX ayarlarken burdan
 yararlanılır.
 
-<--->
-
 ![](Capture5.png)
-{{< /columns >}}
 
-{{< columns >}}
 Kristal bağlantıları uart ve usb bağlantıları aşağıdaki gibi ayarlanmıştır.
 
-<--->
-
 ![](Capture34.png)
-{{< /columns >}}
 
-{{< columns >}}
 Örneğin usb ayarları aşağıdaki gibi yapılabilir.\
 [https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-stm32102.html](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-stm32102.html)
 
-<--->
-
 ![](CaptureUSb.png)
-{{< /columns >}}
 
-{{< columns >}}
+![](CaptureUSB2.png)
+
 Usb kullanmak istediğimizde Clock sorunun olacağını CubeMX önceden tahmin ettiği
 için uyarı veriyor.
 
-<--->
-
 ![](Capture3.png)
-{{< /columns >}}
 
-{{< columns >}}
 Usbye göre clock ayarları aşağıdaki gibi yapılabilir.
 
-<--->
-
 ![](Capture6.png)
-{{< /columns >}}
 
-{{< columns >}}
 Her şey tamamlandığına göre artık projemizi oluşturabiliriz. Bunu ise sadece
 "Generate Project" buttonuna basarak ve devamında istediğimiz IDE seçerek
 yapıyoruz. Kendisi işlemcimize uygun paketleri indirip kuruyor ve projeyi
 oluşturuyor.
 
-<--->
-
 ![](Capture122.png)
-{{< /columns >}}
 
 ### 2. Adım : SW4STM32 IDE Üzerinden Programın Yazılması ve Karta Yüklenmesi
 
-{{< columns >}}
 Sonraki adım olarak yazılım geliştirilmesi ve kodun derlenip karta yüklenmesi
 veya debug edilmesi kalıyor. Ben bu aşamada SW4STM32 kullandım. Bunu kullanma
 sebebim açıkcası öğrenmek istemem. Çünkü bu IDE açık kaynak kodlu Eclipse IDE
 üzerine geliştirilmiş bir IDE ve CubeMX tarafından destekeleniyor. Alternafik
 olarak KEIL veya TRUE STUDIO da kullanabilirsiniz.
 
-<--->
+![](IMG_20160908_143527.jpg)
 
-![](IMG_20161108_183914.jpg)
-{{< /columns >}}
-
-{{< columns >}}
 IDE projenin import edilmesi de çok basit ayrıntılı olarak girmek istemiyorum
 aşağıdaki linkleri takip ederek projeyi bu IDE'ye yükleyip yazılımınızı
 geliştirmeye başlayabilirsiniz.
@@ -174,10 +130,8 @@ geliştirmeye başlayabilirsiniz.
 [https://www.openstm32.org/Importing+a+STCubeMX+generated+project](https://www.openstm32.org/Importing+a+STCubeMX+generated+project)\
 [https://drive.google.com/file/d/0B5j__Lyt9ozbWVM2SWJxXzJ3NDA/view?usp=sharing](https://drive.google.com/file/d/0B5j__Lyt9ozbWVM2SWJxXzJ3NDA/view?usp=sharing)
 
-<--->
-
 ![](IMG_20161108_184301.jpg)
-{{< /columns >}}
+![](IMG_20161108_183914.jpg)
 
 Bugünlük yazım bu kadar, önerilerinizi veya sorunlarınızı paylaşabilirsiniz.
 Tekrar görüşmek üzere...

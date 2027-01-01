@@ -265,25 +265,6 @@ article {
 #main-content > section > article > :first-child { margin-top: 0; }
 #main-content > section > article > :last-child { margin-bottom: 0; }
 
-/* Side by side content on desktop, stacked on small screens */
-.columns {
-    display: grid;
-    gap: 0 var(--space-6);
-    align-items: center;
-    margin: var(--space-4) 0;
-}
-
-.columns > div {
-    min-width: 0;
-}
-
-@media (min-width: 769px) {
-    .columns {
-        grid-auto-flow: column;
-        grid-auto-columns: 1fr;
-    }
-}
-
 /* Pagination */
 .pagination {
     display: flex;

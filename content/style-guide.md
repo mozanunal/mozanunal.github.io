@@ -72,17 +72,6 @@ A callout renders as an aside with an accent rule.
 Hidden content revealed on click.
 {{< /details >}}
 
-## Columns
-
-{{< columns >}}
-Text and images can sit **side by side** on desktop. Each column can hold
-any Markdown.
-
-<--->
-
-On small screens the columns stack in reading order.
-{{< /columns >}}
-
 ## Code
 
 ```go

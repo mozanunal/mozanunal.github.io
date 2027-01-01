@@ -15,7 +15,6 @@ aracı, istediğiniz kadar kanalla kontrol etmeniz mümkün. Benim uygulamamda 2
 adet 2 eksen joystick ve 1 potansiyometre bulunuyor. Yani 5 kanallı örnek bir
 uygulama yaptım. Öncelikle malzemelerden başlayalım.
 
-{{< columns >}}
 1. Arduino Nano
 2. Nrf24l01
 3. 1 adet 10k potansiyometre
@@ -26,22 +25,19 @@ Bu malzemelerle beraber toplam maliyetimiz 7- 8 dolar civarı oluyor. Maximum
 kullanım mesafesi ise 30 40 metre civarında hobi uygulamarına göre oldukça
 yeterli bir mesafe elde ediyoruz.
 
-<--->
-
 ![](IMG_20151110_225602.jpg)
-{{< /columns >}}
 
-{{< columns >}}
+![](IMG_20151110_225557.jpg)
+
 Bağlantılara gelecek olursak nrf24 modülü SPI ile çalışıyor. Arduino'nun uygun
 SPI pinlerine bağlıyoruz. Şemasını kolayca bulabilirsiniz. Joystick modulleri
 için de bir tanesi için 2 analog giriş olmak üzere Arduino Nanonun toplam 4 tane
 analog giriş pinin kullanıyoruz. Potansiyometrenin kullanımı için de 1 adet
 analog giriş pini kullanıyoruz.
 
-<--->
-
 ![](IMG_20151110_225607.jpg)
-{{< /columns >}}
+
+![](IMG_20151110_225613.jpg)
 
 Kumandanın koduyla alakalı olarak değinmek istediğim bir kaç nokta var. Baştaki
 ayarlarda nrf ile ilgili ayarlar yapılıyor. Bu modülle alakalı bir kaç önemli
