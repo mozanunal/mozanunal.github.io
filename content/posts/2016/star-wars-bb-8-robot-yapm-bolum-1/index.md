@@ -19,13 +19,18 @@ kalanını ne zaman bitiririm bilmiyorum. Şu an devam edemiyorum çünkü lipo
 pillerim bitti ve şarj aletini malesef istanbulda unutmuşum. Neyse projemize
 geçelim.
 
+{{< columns >}}
 Gerekli malzemeler 2 tane yüksek torklu, 1 tane daha düşük torklu 360 derece
 dönebilen servo, bir Arduino Nano, Bluetooth Modulü, Motor sürücü modüller bir
 Android Cep Telefonu kontrol için, mekanik kısım için kalın ataçlar ve bir adet
 dünya küre modeli (ana gövdemiz olarak).
 
-![](bb8-droid-star-wars-3d-fx-960x818.jpg)
+<--->
 
+![](bb8-droid-star-wars-3d-fx-960x818.jpg)
+{{< /columns >}}
+
+{{< columns >}}
 Kabaca planladığım mekanik dizayn aşağıdaki gibi. açıklamak gerekirse "artı"
 şeklindeki mekanizmamız droidin kontrol edildiği ve tüm motoların bulunduğu yer.
 Ana küreye sadece kenarlardan motorlar aracılığıyla bağlı alt kısmına ise bir
@@ -38,61 +43,76 @@ korunumundan ağırlık kendi ekseni etrafında dönmeye başladığı anda kür
 ters yönde kendi etrafında dönüyor. Kafa için ise mıknatıs kullanmayı
 düşünüyorum ama onları bölüm 2'de anlatacağım.
 
+<--->
+
 ![](IMG_20160120_151534.jpg)
+{{< /columns >}}
 
 Projemin şu anki halinin kısa bir tanıtım videosu :
 
 {{< youtube id="WhfsFlYk2us" >}}
 
+{{< columns >}}
 Yapılışına geçecek olursak ilk önce model küremizi yerinden çıkarıp dışındaki
 harita kısmını soyuyoruz. Sonra ortadan ikiye ayırıyoruz. Maket bıçağı
 yardımıyla kolayca yapılabilecek bir işlem.
 
-![](IMG_20160117_221948.jpg)
+<--->
 
 ![](IMG_20160117_221951.jpg)
+{{< /columns >}}
 
+{{< columns >}}
 2 adet 360 derece dönebilen servomuzu delikli pertinanks üzerine sabitliyoruz.
 Sağlamlığından emin olmak için plastik kelepçe kullanabiliriz. Servonun uçlarına
 kalın bir atacı şekillendirip takıyoruz. Penseyle küre kenarına göre
 şekillendirip bant ve sıcak silikon kullanarak kürenin kenarlarına
-sabitliyoruz. 
+sabitliyoruz.
+
+<--->
 
 ![](IMG_20160118_001624.jpg)
+{{< /columns >}}
 
-![](IMG_20160118_001633.jpg)
-
+{{< columns >}}
 Ben devremi küçük bir pertinanks üzerine lehimledim. Devrede 1 adet Arduino
 Nano, 1 adet Bluetooth Modulü (HC-06), 1 adet motor sürücü devresi (Servolardan
 birini kontrol etmek için gerekli oldu 360 derece dönmesi için modifiye edince)
-ve yanlardaki 2 adet servoya da doğrudan bağlantı var. Devremi sabitlemeden önce
+ve yanlardaki 2 adet servoya da doğrudan bağlantı var.
+
+<--->
+
+![](IMG_20160118_001646.jpg)
+{{< /columns >}}
+
+{{< columns >}}
+Devremi sabitlemeden önce
 pertinanksın altına ağırlığı taşıyacak bu sefer daha küçük bir servo sabitledim.
 Sabitlemek için plastik kelepçe bant kullandım. Sonra da devremi yukarı
 sabitledim.
 
-![](IMG_20160118_001646.jpg)
-
-![](IMG_20160118_003855.jpg)
-
-![](IMG_20160118_003845.jpg)
-
-![](IMG_20160118_003913.jpg)
-
-![](IMG_20160118_023758.jpg)
+<--->
 
 ![](IMG_20160118_023838.jpg)
+{{< /columns >}}
 
+{{< columns >}}
 Ağırlık olarak aşağıdaki kilit mekanizmasını kullandım ataç kullanarak onu alt
 taraftaki servoya monte ettim. Ama ağırlığımızın disk şeklinde olması gerekiyor
 sonraki versiyonda değiştireceğim.
 
-![](IMG_20160118_135546.jpg)
+<--->
 
+![](IMG_20160118_135546.jpg)
+{{< /columns >}}
+
+{{< columns >}}
 En son olarak pili de ekleyince kürenin içinin son görüntüsü aşağıdaki gibi
 oldu. Bundan sonra tek yapmam gereken kendi yazdığım android programını
 çalıştırıp küreyi kapatıp BB-8 Droidimizi denemek. Kodları ve Android programı
 2\. bölümde paylaşacağım. Tekrar görüşmek üzere.
 
-![](IMG_20160118_164133.jpg)
+<--->
 
 ![](IMG_20160118_164141.jpg)
+{{< /columns >}}

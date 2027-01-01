@@ -266,7 +266,7 @@ article, section {
     display: grid;
     gap: 0 var(--space-6);
     align-items: center;
-    margin-bottom: var(--space-4);
+    margin: var(--space-4) 0;
 }
 
 .columns > div {

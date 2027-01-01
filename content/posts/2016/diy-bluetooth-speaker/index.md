@@ -31,6 +31,7 @@ Toparlamak gerekirse proje için gerekli malzemeler:
   çıkışı olan kartlardan.
 - Hepsini içine koyacağımız kutu
 
+{{< columns >}}
 İlk olarak görüldüğü gibi PAM8610 üzerine bağlantıları yaptım. Direk ses jack'a
 lehimlemek hiç uygun bir yöntem olmasa da elimde dişisinden olmadığı için başka
 çarem yoktu. Projeyi yapmak isteyen arkadaşlara almalarını tavsiye ediyorum.
@@ -39,44 +40,77 @@ elektriksel gürültüden etkilenebiliyor onları da en kısa zamanda değiştir
 planlıyorum. Ama yakınlarında bir PC adaptörü gibi yüksek elektriksel gürültü
 üreten şeyler olmadığı sürece ses kalitesi oldukça iyi.
 
-![](IMG_20161202_224342.jpg)
+<--->
 
+![](IMG_20161202_224342.jpg)
+{{< /columns >}}
+
+{{< columns >}}
 PAM8610 12 volt ile çalışıyor bu yüzden güç dağıtım kartının güç soketine
 doğrudan lehimledim. Yalnız bir ayrıntı var + terminali switchden sonraki yere
 lehimledim böylece sadece düğme ile kapatabiliyorum.
 
-![](IMG_20161202_224352.jpg)
+<--->
 
+![](IMG_20161202_224352.jpg)
+{{< /columns >}}
+
+{{< columns >}}
 Kutuyu kablolar için yanlarından deldim.
 
-![](IMG_20161202_224607.jpg)
+<--->
 
 ![](IMG_20161202_224612.jpg)
+{{< /columns >}}
 
+{{< columns >}}
 Güç konnektörünü yukarı bakacak şekilde kutuya sabitledim bu sayede bluetooth
 ses alıcı direk olarak kutunun dışından usbye bağlayabileceğim.
 
-![](IMG_20161202_224658.jpg)
+<--->
 
+![](IMG_20161202_224658.jpg)
+{{< /columns >}}
+
+{{< columns >}}
 Yukarıda bahsettiğim bağlantı şekli. Ses kablosu doğrudan bluetooth modulüne
 gidiyor. Usb sadece güç vermek için kullanılıyor.
 
-![](IMG_20161202_224754.jpg)
+<--->
 
+![](IMG_20161202_224754.jpg)
+{{< /columns >}}
+
+{{< columns >}}
 Beslemek için gerekli 12V adaptör. Uygun güç konnektörlü olanlarından seçtim.
 
-![](IMG_20161202_225158.jpg)
+<--->
 
+![](IMG_20161202_225158.jpg)
+{{< /columns >}}
+
+{{< columns >}}
 Bahsettiğim hoparlörlerden 2 tanesi. Güçlendirici kartımız 15x2 W çıkış
 verebiliyor. Stereo için uygun.
 
-![](IMG_20161202_225234.jpg)
+<--->
 
-PAM8610 çıkışlarını 
+![](IMG_20161202_225234.jpg)
+{{< /columns >}}
+
+{{< columns >}}
+PAM8610 çıkışlarını
+
+<--->
 
 ![](IMG_20161202_225352.jpg)
+{{< /columns >}}
 
+{{< columns >}}
 Hoparlörleri evimde kullanmaya başladım bile... Yeni bir projede görüşmek
 üzere...
 
+<--->
+
 ![](IMG_20161202_233033.jpg)
+{{< /columns >}}
