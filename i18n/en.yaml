@@ -22,6 +22,8 @@ next:
   other: "Next"
 postNavigation:
   other: "Post navigation"
+openImage:
+  other: "Open full size image"
 lastModified:
   other: "Last modified"
 categories:

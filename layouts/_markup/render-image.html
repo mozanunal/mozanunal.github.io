@@ -1,0 +1,2 @@
+<a class="image-link" href="{{ .Destination | safeURL }}"{{ if not .PlainText }} aria-label="{{ i18n "openImage" | default "Open full size image" }}"{{ end }}><img src="{{ .Destination | safeURL }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }}></a>
+{{- /* chomp trailing newline */ -}}

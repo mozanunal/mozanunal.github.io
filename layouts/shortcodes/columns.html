@@ -1,0 +1,7 @@
+<div class="columns">
+  {{- range split .Inner "<--->" }}
+  <div>
+    {{ $.Page.RenderString (dict "display" "block") (trim . "\n ") }}
+  </div>
+  {{- end }}
+</div>

@@ -219,6 +219,19 @@ video {
     border-radius: var(--radius-md);
 }
 
+/* Keep tall photos and phone screenshots within one screen. */
+article img,
+article video {
+    max-height: min(80vh, 40rem);
+}
+
+a.image-link {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    cursor: zoom-in;
+}
+
 details summary {
     cursor: pointer;
     padding-bottom: var(--space-2);
@@ -247,6 +260,25 @@ article, section {
 
 #main-content > section > article > :first-child { margin-top: 0; }
 #main-content > section > article > :last-child { margin-bottom: 0; }
+
+/* Side by side content on desktop, stacked on small screens */
+.columns {
+    display: grid;
+    gap: 0 var(--space-6);
+    align-items: center;
+    margin-bottom: var(--space-4);
+}
+
+.columns > div {
+    min-width: 0;
+}
+
+@media (min-width: 769px) {
+    .columns {
+        grid-auto-flow: column;
+        grid-auto-columns: 1fr;
+    }
+}
 
 /* Pagination */
 .pagination {
@@ -390,6 +422,10 @@ a.post-nav-next {
 
     a[href]::after {
         content: " (" attr(href) ")";
+    }
+
+    a.image-link::after {
+        content: none;
     }
 
     pre, blockquote {
